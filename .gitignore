@@ -1,0 +1,15 @@
+# Byte‑compiled / optimized / environment
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
